@@ -15,19 +15,32 @@ We provide to businesses and individuals access to a Voice over Internet Protoco
    :maxdepth: 2
    :caption: Contents:
 
-Portal
-------
+Account Activations
+-------------------
 
-`Login <https://portal.e4sip.com/>`_
+To begin the account activation process, `please complete this form <https://portal.e4sip.com/signup.html>`_.
 
-Support
--------
+Customer Portal
+---------------
 
-.. Cusotmer Support Methods:
+.. list-table:: Cusotmer Portal
+    :widths: 30 70
 
-:Email: `support@e4sip.com <support@e4sip.com>`_
-:Ticketing: `ZenDesk <https://uisvcs.zendesk.com/hc/en-us>`_
-:Phone: `Ticketing <https://portal.e4sip.com/>`_
+    * - Login
+      - `https://portal.e4sip.com/ <https://portal.e4sip.com/>`_
 
+Customer Support
+----------------
 
+.. list-table:: Contact Cusotmer Support
+    :widths: 30 70
+
+    * - E-Mail
+      - `support@uisvcs.zendesk.com <support@uisvcs.zendesk.com>`_
+
+    * - Ticketing
+      - `https://uisvcs.zendesk.com <https://uisvcs.zendesk.com/hc/en-us>`_
+
+    * - Phone
+      - `(231) 427-9000`
 
