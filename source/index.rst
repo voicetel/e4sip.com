@@ -20,7 +20,7 @@ To begin the account activation process, `please complete this form <https://por
 Customer Portal
 ---------------
 
-.. list-table:: Cusotmer Portal
+.. list-table:: Customer Portal
     :widths: 30 70
 
     * - Login
@@ -29,7 +29,7 @@ Customer Portal
 Customer Support
 ----------------
 
-.. list-table:: Contact Cusotmer Support
+.. list-table:: Contact Customer Support
     :widths: 30 70
 
     * - E-Mail
@@ -41,3 +41,13 @@ Customer Support
     * - Phone
       - `(231) 427-9000`
 
+Documentation
+-------------
+
+.. list-table:: Miscellaneous Documentation
+
+    * - API Endpoints
+      - `api.e4sip.com <http://api.e4sip.com>`_
+
+    * - Terms & Conditions
+      - `Legal <https://portal.e4sip.com/legal.php>`_
